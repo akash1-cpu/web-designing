@@ -1,0 +1,109 @@
+/* Main Body */
+body {
+    margin: 20px 2%;
+    border: 2px solid black;
+    padding: 4px 8px 42px;
+    min-height: 160px;
+    font-family: "Times New Roman", serif;
+}
+
+/* Block Example - Header */
+header {
+    display: block;
+    background: lightgray;
+    padding: 16px 10px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* Inline Example */
+header span {
+    display: inline;
+    color: red;
+}
+
+/* Inline-block Navigation */
+.inline-block-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 10px 0;
+}
+
+.inline-block-menu li {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.inline-block-menu a {
+    display: inline-block;
+    text-decoration: none;
+    padding: 10px 5px;
+    background: lightblue;
+    color: purple;
+}
+
+/* Float Navigation */
+.float-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.float-menu li {
+    float: left;
+    margin-right: 10px;
+}
+
+.float-menu a {
+    display: block;
+    text-decoration: none;
+    padding: 10px 5px;
+    background: lightgreen;
+    color: purple;
+}
+
+/* Clear Example */
+.clear {
+    clear: both;
+}
+```[cite: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+
+---
+
+### Updated `Experiment_07.html`
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiment 07</title>
+    <link rel="stylesheet" href="Experiment_07.css">
+</head>
+<body>
+    <header>
+        <h1>Block Header <span>Inline Highlight</span></h1>
+    </header>
+
+    <nav class="inline-block-menu">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <nav class="float-menu">
+        <ul>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#blog">Blog</a></li>
+        </ul>
+    </nav>
+
+    <div class="clear"></div>
+
+    <p>Content below the floated menu after clearing floats.</p>
+</body>
+</html>
